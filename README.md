@@ -14,15 +14,7 @@ My name is Elijah Baez and I'm a Computer Engineering major at the University of
 
 ## 🎓 Experience
 
-<img src="UFLogo.webp" width="200">
-
-**Computer Engineering — University of Florida**
-
-Expected Graduation: May 2029
-
----
-
-<img src="ngc.png" width="200">
+<img src="ngc.svg" width="200">
 
 **Incoming Digital Engineer Intern**
 
@@ -32,11 +24,19 @@ June 2027 - August 2027
 
 <img src="ESPTransparent.png" width="160">
 
-**Founder — ESPBuilds.com**
+**Founder – ESPBuilds.com**
 
 October 2024 – Present
 
 Built and scaled a custom PC building business to **$100,000+ in revenue**, providing custom systems tailored to performance and budget requirements.
+
+---
+
+<img src="UFLogo.webp" width="200">
+
+**B.S. in Computer Engineering – University of Florida**
+
+Expected Graduation: May 2029
 
 <br>
 
